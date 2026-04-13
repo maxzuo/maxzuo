@@ -16,19 +16,17 @@ I'm always looking to collaborate on research projects!
 
 ### Stats
 <span>
-<a href="https://github.com/maxzuo">
-  <picture>
-    <source
-      srcset="https://github-readme-stats-fast.vercel.app/api?username=maxzuo&theme=dark&show_icons=true&hide_rank=true&icon_color=FF00F7&hide_title=true&line_height=22"
-      media="(prefers-color-scheme: dark)"
-    />
-    <source
-      srcset="https://github-readme-stats-fast.vercel.app/api?username=maxzuo&show_icons=true&hide_rank=true&icon_color=FF00F7&hide_title=true&line_height=22"
-      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-    />
-    <img src="https://github-readme-stats.vercel.app/api/?username=maxzuo&show_icons=true&hide_rank=true&icon_color=FF00F7&hide_title=true&line_height=22" />
-  </picture>
-</a>
+<picture>
+  <source
+    srcset="https://github-readme-stats-fast.vercel.app/api?username=maxzuo&theme=dark&show_icons=true&hide_rank=true&icon_color=FF00F7&hide_title=true&line_height=22"
+    media="(prefers-color-scheme: dark)"
+  />
+  <source
+    srcset="https://github-readme-stats-fast.vercel.app/api?username=maxzuo&show_icons=true&hide_rank=true&icon_color=FF00F7&hide_title=true&line_height=22"
+    media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
+  />
+  <img src="https://github-readme-stats.vercel.app/api/?username=maxzuo&show_icons=true&hide_rank=true&icon_color=FF00F7&hide_title=true&line_height=22" />
+</picture>
 <a href="https://stackoverflow.com/users/7871685/m-z">
   <picture>
     <source
