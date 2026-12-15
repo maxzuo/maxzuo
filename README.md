@@ -27,7 +27,7 @@ I'm always looking to collaborate on research projects!
   />
   <img src="https://github-readme-stats.vercel.app/api/?username=maxzuo&show_icons=true&hide_rank=true&icon_color=FF00F7&hide_title=true&line_height=22" />
 </picture>
-<a href="https://stackoverflow.com/users/7871685/m-z">
+<a href="https://stackoverflow.com/users/mz">
   <picture>
     <source
       srcset="https://readme-components-theta.vercel.app/api?component=stackoverflow&stackoverflowid=7871685&theme=dark&fill=linear-gradient%2830deg%2C%20%2300A8B6%200%25%2C%20%23FF00F7%20100%25%29%3B%0A&shadow=none&margin=0"
